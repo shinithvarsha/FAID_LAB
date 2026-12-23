@@ -1,0 +1,107 @@
+[
+    {
+        "id": 1,
+        "name": "Aarav Sharma",
+        "marks": {
+            "math": 85,
+            "science": 90,
+            "english": 78,
+            "computer": 88
+        },
+        "total": 341,
+        "percentage": 85.25,
+        "grade": "A",
+        "result": "Pass",
+        "extra_info": {
+            "email": "Sincere@april.biz",
+            "phone": "1-770-736-8031 x56442",
+            "city": "Gwenborough",
+            "company": "Romaguera-Crona",
+            "data_source": "API"
+        }
+    },
+    {
+        "id": 2,
+        "name": "Priya Nair",
+        "marks": {
+            "math": 72,
+            "science": 88,
+            "english": 91,
+            "computer": 85
+        },
+        "total": 336,
+        "percentage": 84.0,
+        "grade": "A",
+        "result": "Pass",
+        "extra_info": {
+            "email": "Shanna@melissa.tv",
+            "phone": "010-692-6593 x09125",
+            "city": "Wisokyburgh",
+            "company": "Deckow-Crist",
+            "data_source": "API"
+        }
+    },
+    {
+        "id": 3,
+        "name": "Rahul Verma",
+        "marks": {
+            "math": 55,
+            "science": 63,
+            "english": 70,
+            "computer": 75
+        },
+        "total": 263,
+        "percentage": 65.75,
+        "grade": "C",
+        "result": "Pass",
+        "extra_info": {
+            "email": "Nathan@yesenia.net",
+            "phone": "1-463-123-4447",
+            "city": "McKenziehaven",
+            "company": "Romaguera-Jacobson",
+            "data_source": "API"
+        }
+    },
+    {
+        "id": 4,
+        "name": "Sneha Iyer",
+        "marks": {
+            "math": 92,
+            "science": 95,
+            "english": 89,
+            "computer": 96
+        },
+        "total": 372,
+        "percentage": 93.0,
+        "grade": "A+",
+        "result": "Pass",
+        "extra_info": {
+            "email": "Julianne.OConner@kory.org",
+            "phone": "493-170-9623 x156",
+            "city": "South Elvis",
+            "company": "Robel-Corkery",
+            "data_source": "API"
+        }
+    },
+    {
+        "id": 5,
+        "name": "Karan Mehta",
+        "marks": {
+            "math": 40,
+            "science": 49,
+            "english": 58,
+            "computer": 65
+        },
+        "total": 212,
+        "percentage": 53.0,
+        "grade": "D",
+        "result": "Pass",
+        "extra_info": {
+            "email": "Lucio_Hettinger@annie.ca",
+            "phone": "(254)954-1289",
+            "city": "Roscoeview",
+            "company": "Keebler LLC",
+            "data_source": "API"
+        }
+    }
+]
